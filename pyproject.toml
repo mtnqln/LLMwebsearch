@@ -1,0 +1,17 @@
+[project]
+name = "llm-websearch"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "ddgs>=9.14.2",
+    "fastapi>=0.136.1",
+    "playwright>=1.59.0",
+    "pydantic>=2.13.4",
+    "readability-lxml>=0.8.4.1",
+    "requests>=2.33.1",
+    "uvicorn[standard]>=0.46.0",
+    "websocket-client>=1.9.0",
+]
