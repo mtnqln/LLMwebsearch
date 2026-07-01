@@ -1,6 +1,6 @@
 from fastapi import FastAPI
-from api.dto import Question, Answer
-from core.run_pipeline import run_websearch
+from src.api.dto import Question, Answer
+from src.core.run_pipeline import run_websearch
 import logging
 
 logger = logging.getLogger(__name__)

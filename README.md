@@ -14,7 +14,25 @@ curl -LO https://github.com/h4ckf0r0day/obscura/releases/latest/download/obscura
 tar xzf obscura-aarch64-macos.tar.gz
 ```
 
-### Example
+## Quick start / Usage
+
+Start by cloning the repo: 
+```
+git clone git@github.com:mtnqln/LLMwebsearch.git && cd LLMwebsearch
+```
+
+### Using docker 
+
+Make sure docker is installed first.
+Then use the dockerfile:
+```
+# Build the docker image
+sudo docker build -t minitavily .
+# Run the container
+sudo docker run -d -p 5000:5000 --name minitavily minitavily
+```
+
+### With python
 
 Start the server : `uv run main.py`
 

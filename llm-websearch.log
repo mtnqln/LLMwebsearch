@@ -1,0 +1,14 @@
+INFO:src.api.api:Received payload. Treating ... 
+INFO:ddgs.ddgs:Spawned ddgs api service (PID: 1605639)
+WARNING:ddgs.ddgs:Timed out waiting for ddgs api service to start
+INFO:primp:response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Who%20won%20the%202024/2025%20UEFA%20Champions%20League 200
+INFO:ddgs.ddgs:Error in engine grokipedia: TimeoutException(TimeoutError('error sending request for url (https://grokipedia.com/api/typeahead?query=Who+won+the+2024%2F2025+UEFA+Champions+League&limit=1)', 'https://grokipedia.com/api/typeahead?query=Who+won+the+2024%2F2025+UEFA+Champions+League&limit=1'))
+INFO:primp:response: https://yandex.com/search/site/?text=Who+won+the+2024%2F2025+UEFA+Champions+League&web=1&searchid=8719364 200
+INFO:primp:response: https://search.brave.com/search?q=Who+won+the+2024%2F2025+UEFA+Champions+League&source=web&tf=py 200
+INFO:src.api.api:Received payload. Treating ... 
+INFO:ddgs.ddgs:Spawned ddgs api service (PID: 1606635)
+WARNING:ddgs.ddgs:Timed out waiting for ddgs api service to start
+INFO:primp:response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Who%20won%20the%202024/2025%20UEFA%20Champions%20League 200
+INFO:ddgs.ddgs:Error in engine grokipedia: TimeoutException(TimeoutError('error sending request for url (https://grokipedia.com/api/typeahead?query=Who+won+the+2024%2F2025+UEFA+Champions+League&limit=1)', 'https://grokipedia.com/api/typeahead?query=Who+won+the+2024%2F2025+UEFA+Champions+League&limit=1'))
+INFO:primp:response: https://search.yahoo.com/search;_ylt=LtJqKp-a60oKYSdtxcVjZ-hN;_ylu=CWIkhyld2ldfKN17XLLyVPgLEAgou1QgGuiSk4hE4y4v9VQ?p=Who+won+the+2024%2F2025+UEFA+Champions+League&btf=y 200
+INFO:primp:response: https://yandex.com/search/site/?text=Who+won+the+2024%2F2025+UEFA+Champions+League&web=1&searchid=9862080 200

@@ -1,7 +1,7 @@
-from core.clean_pages import clean_pages
-from core.scrap_pages import scrap_pages
-from core.search_web import search_web
-from utils.setup import setup_webscrapper
+from src.core.clean_pages import clean_pages
+from src.core.scrap_pages import scrap_pages
+from src.core.search_web import search_web
+from src.utils.setup import setup_webscrapper
 
 def run_websearch(question:str):
     # Retrieving top matching url for the question
